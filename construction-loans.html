@@ -53,6 +53,9 @@ h1{font-size:42px;color:var(--navy);line-height:1.2;margin-bottom:16px}
 .box{background:var(--white);padding:26px;border-radius:10px;border:1px solid var(--border);box-shadow:var(--shadow)}
 .box h3{color:var(--navy);margin-bottom:8px;font-size:19px}
 .box p{color:var(--text-soft);font-size:15px}
+.faq{background:var(--white);border:1px solid var(--border);border-radius:10px;box-shadow:var(--shadow);padding:8px 26px;margin-bottom:16px}
+.faq h3{color:var(--navy);padding:16px 0 6px;font-size:17px}
+.faq p{color:var(--text-soft);font-size:15px;padding-bottom:16px}
 .process{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:step}
 .step{background:var(--white);padding:24px;border-radius:10px;border:1px solid var(--border);box-shadow:var(--shadow);counter-increment:step;position:relative;margin-top:14px}
 .step::before{content:counter(step);position:absolute;top:-14px;left:20px;background:var(--gold);color:var(--navy);width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700}
@@ -96,6 +99,54 @@ footer a{color:var(--gold);text-decoration:none}
   },
   "areaServed": "Alberta, Canada",
   "description": "Draw-based private construction financing for Alberta builders and developers. Loans from $50,000 to $5,000,000+, rates 10%–16%, flexible draw schedules."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do construction draws work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Instead of one lump sum, funds are advanced in stages as work is completed. Each draw is released against verified progress, and you pay interest only on what you've drawn."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do construction loans cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Rates typically run 10% to 16%, depending on the project, loan-to-cost or loan-to-value (up to 75%), mortgage position, and exit plan. Terms run 6 to 24 months, with renewals available."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can the loan include the land purchase?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We can fund lot acquisition, servicing, and pre-construction costs as part of a project that's on a clear path to a build."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do you need to review a construction project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Typically the land details, build budget, plans and permit status, draw schedule, timeline, your building experience, and how the loan will be repaid, whether by sale of the finished units or a refinance once complete."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you finance a stalled or unfinished project?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Completion financing provides the capital to finish a stalled build and bring it to occupancy or sale, as long as there's sufficient value in the finished project."
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -174,6 +225,30 @@ footer a{color:var(--gold);text-decoration:none}
     <tr><td>Project Types</td><td>Residential, multi-family, land/servicing, mixed-use</td></tr>
     <tr><td>Geography</td><td>Alberta-wide</td></tr>
   </table>
+</section>
+
+<section class="section" id="faq">
+  <h2>Construction Loan FAQ</h2>
+  <div class="faq">
+    <h3>How do construction draws work?</h3>
+    <p>Instead of one lump sum, funds are advanced in stages as work is completed. Each draw is released against verified progress, and you pay interest only on what you've drawn.</p>
+  </div>
+  <div class="faq">
+    <h3>What do construction loans cost?</h3>
+    <p>Rates typically run 10% to 16%, depending on the project, loan-to-cost or loan-to-value (up to 75%), mortgage position, and exit plan. Terms run 6 to 24 months, with renewals available.</p>
+  </div>
+  <div class="faq">
+    <h3>Can the loan include the land purchase?</h3>
+    <p>Yes. We can fund lot acquisition, servicing, and pre-construction costs as part of a project that's on a clear path to a build.</p>
+  </div>
+  <div class="faq">
+    <h3>What do you need to review a construction project?</h3>
+    <p>Typically the land details, build budget, plans and permit status, draw schedule, timeline, your building experience, and how the loan will be repaid, whether by sale of the finished units or a refinance once complete.</p>
+  </div>
+  <div class="faq">
+    <h3>Can you finance a stalled or unfinished project?</h3>
+    <p>Yes. Completion financing provides the capital to finish a stalled build and bring it to occupancy or sale, as long as there's sufficient value in the finished project.</p>
+  </div>
 </section>
 
 <section class="section">
