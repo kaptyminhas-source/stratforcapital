@@ -243,6 +243,7 @@ footer a{color:var(--gold);text-decoration:none}
     </div>
     <form action="/api/submit" method="POST">
       <input class="hp" type="text" name="website_url" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="form_ts" id="form_ts">
       <input type="hidden" name="utm_source" value="">
       <input type="hidden" name="utm_medium" value="">
       <input type="hidden" name="utm_campaign" value="">
@@ -258,6 +259,7 @@ footer a{color:var(--gold);text-decoration:none}
       <input id="amount" type="text" name="amount">
       <label for="description">Brief Description</label>
       <textarea id="description" name="description" rows="3"></textarea>
+      <input type="hidden" name="service_interest" value="Private Lending Edmonton">
       <button type="submit">Get My Free Assessment</button>
     </form>
   </div>
@@ -281,6 +283,10 @@ footer a{color:var(--gold);text-decoration:none}
       if(input) input.value=v||sessionStorage.getItem(k)||'';
     }
   });
+  if(form){
+    var ts=form.querySelector('input[name="form_ts"]');
+    if(ts) ts.value=Date.now();
+  }
 })();
 </script>
 </body>
